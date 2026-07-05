@@ -100,7 +100,8 @@ const theme = createTheme({
   },
 });
 
-const BACKEND_URL = '';
+
+const BACKEND_URL = import.meta.env.VITE_BACKEND_URL || 'https://med-trust-8t75.vercel.app'
 
 function formatTime(s) {
   if (!s) return '0:00';
